@@ -1,6 +1,4 @@
 # FinOpsFlow
-Cloud Cost Intelligence &amp; Unit Economics Engine
-# FinOpsFlow
 ### Cloud Cost Intelligence & Unit Economics Engine
 
 **FinOpsFlow** is a cloud cost intelligence and unit economics platform designed to help organizations understand, standardize, analyze, and optimize their cloud infrastructure spending across multiple cloud providers.
