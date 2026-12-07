@@ -1,0 +1,45 @@
+Column_Name,Data_Type,Missing_Count,Missing_Percentage,Unique_Values,Missing_Category,Recommended_Action
+ChargeClass,float64,10000,100.0,0,Very High Missingness,Investigate - Mostly Missing
+CommitmentDiscountName,object,9997,99.97,3,Very High Missingness,Investigate - Mostly Missing
+CommitmentDiscountCategory,object,9971,99.71,2,Very High Missingness,Investigate - Mostly Missing
+CommitmentDiscountId,object,9971,99.71,5,Very High Missingness,Investigate - Mostly Missing
+CommitmentDiscountStatus,object,9971,99.71,1,Very High Missingness,Investigate - Mostly Missing
+CommitmentDiscountType,object,9971,99.71,2,Very High Missingness,Investigate - Mostly Missing
+ResourceName,object,9509,95.09,227,Very High Missingness,Investigate - Mostly Missing
+AvailabilityZone,object,8904,89.03999999999999,107,Very High Missingness,Investigate - Mostly Missing
+ResourceType,object,8043,80.43,34,Very High Missingness,Investigate - Mostly Missing
+Tags,object,3221,32.21,1828,High Missingness,Investigate - Optional Metadata
+ResourceId,object,868,8.68,6252,Moderate Missingness,Retain - Check Missing Values
+SkuPriceId,object,104,1.04,861,Low Missingness,Retain - Check Missing Values
+RegionId,object,72,0.72,39,Low Missingness,Retain - Check Missing Values
+ContractedUnitPrice,float64,72,0.72,73,Low Missingness,Retain - Check Missing Values
+ContractedCost,float64,68,0.6799999999999999,244,Low Missingness,Retain - Check Missing Values
+BillingAccountName,object,68,0.6799999999999999,1,Low Missingness,Retain - Check Missing Values
+PricingCategory,object,68,0.6799999999999999,4,Low Missingness,Retain - Check Missing Values
+RegionName,object,40,0.4,52,Low Missingness,Retain - Check Missing Values
+ConsumedUnit,object,36,0.36,50,Low Missingness,Retain - Check Missing Values
+ConsumedQuantity,float64,36,0.36,5444,Low Missingness,Retain - Check Missing Values
+ListUnitPrice,float64,12,0.12,266,Low Missingness,Retain - Check Missing Values
+PricingQuantity,float64,4,0.04,5441,Low Missingness,Retain - Check Missing Values
+SkuId,object,4,0.04,865,Low Missingness,Retain - Check Missing Values
+PricingUnit,object,4,0.04,50,Low Missingness,Retain - Check Missing Values
+PublisherName,object,3,0.03,5,Low Missingness,Retain - Check Missing Values
+ServiceCategory,object,1,0.01,15,Low Missingness,Retain - Check Missing Values
+ListCost,float64,1,0.01,3812,Low Missingness,Retain - Check Missing Values
+BilledCost,float64,0,0.0,3819,Complete,Retain - Complete
+ChargePeriodEnd,object,0,0.0,720,Complete,Retain - Complete
+ChargeFrequency,object,0,0.0,3,Complete,Retain - Complete
+ChargeDescription,object,0,0.0,738,Complete,Retain - Complete
+ChargeCategory,object,0,0.0,4,Complete,Retain - Complete
+BillingPeriodEnd,object,0,0.0,2,Complete,Retain - Complete
+BillingPeriodStart,object,0,0.0,2,Complete,Retain - Complete
+BillingCurrency,object,0,0.0,1,Complete,Retain - Complete
+BillingAccountId,object,0,0.0,3,Complete,Retain - Complete
+EffectiveCost,float64,0,0.0,256,Complete,Retain - Complete
+InvoiceIssuerName,object,0,0.0,5,Complete,Retain - Complete
+ChargePeriodStart,object,0,0.0,721,Complete,Retain - Complete
+ProviderName,object,0,0.0,3,Complete,Retain - Complete
+ServiceName,object,0,0.0,63,Complete,Retain - Complete
+Id,int64,0,0.0,10000,Complete,Retain - Complete
+SubAccountId,object,0,0.0,93,Complete,Retain - Complete
+SubAccountName,object,0,0.0,85,Complete,Retain - Complete
