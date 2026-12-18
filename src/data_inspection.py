@@ -1,7 +1,6 @@
-import sys
-print(sys.executable)
 import pandas as pd
 from pathlib import Path
+from data_validation import validate_required_columns
 
 # ==========================================================
 # FINOPSFLOW - CLOUD COST INTELLIGENCE ENGINE
@@ -25,8 +24,47 @@ if not file_path.exists():
 
 df = pd.read_csv(file_path)
 
+# Stop immediately if the CSV contains no records.
 if df.empty:
     raise ValueError("Dataset is empty.")
+
+# These columns are required by the current 31-step analysis below.
+# If one is missing, validation reports it before the analysis fails later.
+required_columns = [
+    "ProviderName",
+    "BillingCurrency",
+    "ServiceName",
+    "ServiceCategory",
+    "ChargeCategory",
+    "BilledCost",
+    "EffectiveCost",
+    "ListCost",
+    "ContractedCost",
+    "PricingQuantity",
+    "ConsumedQuantity",
+    "ChargeDescription",
+    "ResourceId",
+    "ResourceName",
+    "ResourceType",
+    "AvailabilityZone",
+    "CommitmentDiscountName",
+    "CommitmentDiscountCategory",
+    "CommitmentDiscountId",
+    "CommitmentDiscountStatus",
+    "CommitmentDiscountType",
+    "PricingUnit",
+    "ConsumedUnit",
+    "SkuId",
+    "Id",
+    "BillingPeriodStart",
+    "BillingPeriodEnd",
+    "ChargePeriodStart",
+    "ChargePeriodEnd",
+    "Tags",
+]
+
+# Check that every column used by this version of the analysis exists.
+validate_required_columns(df, required_columns)
 
 print("Dataset loaded successfully!")
 
