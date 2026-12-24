@@ -151,3 +151,16 @@ This project is being developed as part of an academic team project, with a focu
 ---
 
 **FinOpsFlow — From Cloud Spending to Business Intelligence.**
+## Contributors
+
+This project is developed collaboratively by a team focused on cloud cost intelligence, data engineering, and financial analytics.
+
+### Development Contributions
+
+- Project documentation and maintenance
+- Data processing and analytics
+- Cloud cost analysis
+- Dashboard development
+- Testing and integration
+
+Contributions are managed through GitHub branches and pull requests.
