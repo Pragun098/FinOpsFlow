@@ -1,7 +1,10 @@
 import pandas as pd
 from pathlib import Path
-from data_validation import validate_required_columns
-
+from data_validation import (
+    validate_required_columns,
+    validate_numeric_columns,
+    validate_date_columns
+)
 # ==========================================================
 # FINOPSFLOW - CLOUD COST INTELLIGENCE ENGINE
 # COMPLETE EDA AND DATA INVESTIGATION
@@ -69,7 +72,11 @@ validate_required_columns(df, required_columns)
 print("Dataset loaded successfully!")
 
 
-# Safely convert important numeric columns
+# ==========================================================
+# DATA VALIDATION: NUMERIC AND DATE COLUMNS
+# ==========================================================
+
+# Columns that should contain numeric billing values.
 numeric_columns = [
     "BilledCost",
     "EffectiveCost",
@@ -79,12 +86,31 @@ numeric_columns = [
     "ConsumedQuantity"
 ]
 
+# Validate numeric data BEFORE converting it.
+# This prevents invalid text values from silently becoming NaN.
+validate_numeric_columns(df, numeric_columns)
+
+
+# Columns that should contain valid date values.
+date_columns = [
+    "BillingPeriodStart",
+    "BillingPeriodEnd",
+    "ChargePeriodStart",
+    "ChargePeriodEnd"
+]
+
+# Check date values before the date analysis begins.
+validate_date_columns(df, date_columns)
+
+
+# Convert numeric columns after successful validation.
 for column in numeric_columns:
-    if column in df.columns:
-        df[column] = pd.to_numeric(
-            df[column],
-            errors="coerce"
-        )
+    df[column] = pd.to_numeric(
+        df[column],
+        errors="coerce"
+    )
+
+print("All initial data validations completed successfully.")
 
 
 # STEP 3: FIRST FIVE RECORDS
